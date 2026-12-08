@@ -56,7 +56,13 @@
     /* HERO */
     .hero {min-height:clamp(560px,calc(92svh - 84px),820px);position:relative;display:grid;align-items:center;isolation:isolate;overflow:hidden;}
     .hero-photo {position:absolute;inset:0 27% 0 0;z-index:-2;}
-    .hero-photo img {width:100%;height:100%;object-fit:cover;object-position:50% 46%;}
+   .hero-photo img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 46%;
+  filter:brightness(1.04) contrast(0.94) saturate(0.95);
+}
     .hero-photo::after {content:'';position:absolute;inset:0;background:linear-gradient(270deg,var(--paper) 0%,rgba(246,242,235,.94) 3%,rgba(246,242,235,.50) 12%,rgba(246,242,235,.12) 23%,transparent 34%);}
     .hero .container {display:flex;justify-content:flex-end;}
     .hero-copy {width:max-content;max-width:100%;padding-block:70px;text-align:left;}
